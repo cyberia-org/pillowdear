@@ -1,0 +1,32 @@
+{
+  "policy": "direct-local-packages-only",
+  "packages": {
+    "htmx.org": {
+      "version": "2.0.11",
+      "source": "https://registry.npmjs.org/htmx.org/-/htmx.org-2.0.11.tgz",
+      "localPath": "vendor/htmx/htmx.min.js",
+      "bytes": 52182,
+      "sha256": "d6fdc75f204e6bdefa99b69bf1e6d4ac69b8a364f77929f45c13476b4000f717",
+      "license": "BSD-2-Clause"
+    },
+    "tailwindcss": {
+      "version": "4.3.5",
+      "source": "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-linux-arm64-musl",
+      "compiledPath": "assets/css/tailwind.css",
+      "sourceInput": "src/css/input.css",
+      "license": "MIT"
+    }
+  },
+  "assets": {
+    "pillowdear-profile": {
+      "localPath": "assets/img/pillowdear-profile.jpg",
+      "mime": "image/jpeg",
+      "width": 900,
+      "height": 900,
+      "bytes": 131034,
+      "sha256": "1ea41f1262e55715f463ae17f6bda20ac059a6babad1f501906bba3393d9b646",
+      "sourceChannel": "https://www.youtube.com/@pillowdear",
+      "sourceUrl": "https://yt3.googleusercontent.com/_MenDDzC5Na3OEFXk9L0lg1RYkmbP3th6ug6l0v8MwSGjEFH61CBmtm_VT2D3IXN1NZ_S_nUQQ=s900-c-k-c0x00ffffff-no-rj"
+    }
+  }
+}

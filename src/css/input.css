@@ -1,0 +1,4 @@
+@import "tailwindcss" source(none);
+@config "../../tailwind.config.js";
+@source "../../index.html";
+@source "../../partials";
