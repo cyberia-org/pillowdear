@@ -1,0 +1,114 @@
+<section class="stage-fragment space-y-6" data-view="videos-hub">
+  <div class="glass-panel rounded-2xl p-6 sm:p-8">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-widest text-sky-300">Curated YouTube Showcase</p>
+        <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Videos &amp; ASMR Hub</h2>
+        <p class="mt-1 text-sm text-violet-100/80">
+          Filter PillowDear&rsquo;s YouTube series dynamically via HTMX &mdash; zero client-side JS frameworks.
+        </p>
+      </div>
+      <a
+        href="https://youtube.com/@pillowdear/videos"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center rounded-xl border border-sky-400/45 bg-sky-500/15 px-4 py-2 text-xs font-semibold text-sky-200 hover:bg-sky-500/25"
+      >
+        Browse All on YouTube →
+      </a>
+    </div>
+
+    <div class="mt-5 flex flex-wrap items-center gap-2" role="group" aria-label="Video category filters">
+      <button
+        type="button"
+        id="filter-all"
+        hx-get="./partials/videos-all.html"
+        hx-target="#video-grid-stage"
+        hx-swap="innerHTML"
+        hx-indicator="#video-loader"
+        class="nav-tab rounded-full px-4 py-1.5 text-xs font-semibold"
+      >
+        All Series
+      </button>
+      <button
+        type="button"
+        id="filter-asmr"
+        hx-get="./partials/videos-asmr.html"
+        hx-target="#video-grid-stage"
+        hx-swap="innerHTML"
+        hx-indicator="#video-loader"
+        class="nav-tab rounded-full px-4 py-1.5 text-xs font-semibold"
+      >
+        Sleep &amp; ASMR
+      </button>
+      <button
+        type="button"
+        id="filter-music"
+        hx-get="./partials/videos-music.html"
+        hx-target="#video-grid-stage"
+        hx-swap="innerHTML"
+        hx-indicator="#video-loader"
+        class="nav-tab rounded-full px-4 py-1.5 text-xs font-semibold"
+      >
+        Singing &amp; Covers
+      </button>
+      <button
+        type="button"
+        id="filter-gaming"
+        hx-get="./partials/videos-gaming.html"
+        hx-target="#video-grid-stage"
+        hx-swap="innerHTML"
+        hx-indicator="#video-loader"
+        class="nav-tab rounded-full px-4 py-1.5 text-xs font-semibold"
+      >
+        Gaming &amp; Handcams
+      </button>
+      <span id="video-loader" class="htmx-indicator ml-2 font-mono text-xs text-sky-300" aria-hidden="true">
+        Updating…
+      </span>
+    </div>
+  </div>
+
+  <div id="video-grid-stage" aria-live="polite">
+    <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-filter="all">
+      <article class="glass-card flex flex-col justify-between rounded-2xl p-5">
+        <div>
+          <span class="rounded-full bg-sky-500/15 px-2.5 py-0.5 font-mono text-xs text-sky-200">ASMR</span>
+          <h3 class="mt-3 text-base font-bold text-white">Sleep-Aid &amp; Dream Entity Roleplays</h3>
+          <p class="mt-2 text-xs leading-relaxed text-violet-100/80">
+            Gentle whispers, comforting affirmations, and binaural soundscapes to help you drift off peacefully.
+          </p>
+        </div>
+        <a href="https://youtube.com/@pillowdear/playlists" target="_blank" rel="noopener noreferrer" class="mt-4 text-xs font-semibold text-sky-300 hover:underline">
+          Listen on @pillowdear →
+        </a>
+      </article>
+
+      <article class="glass-card flex flex-col justify-between rounded-2xl p-5">
+        <div>
+          <span class="rounded-full bg-rose-500/15 px-2.5 py-0.5 font-mono text-xs text-rose-200">Music</span>
+          <h3 class="mt-3 text-base font-bold text-white">Vocal Covers &amp; Singing Sessions</h3>
+          <p class="mt-2 text-xs leading-relaxed text-violet-100/80">
+            Heartfelt vocal covers and cozy karaoke nights showcasing PillowDear&rsquo;s melodic range.
+          </p>
+        </div>
+        <a href="https://youtube.com/@pillowdear/videos" target="_blank" rel="noopener noreferrer" class="mt-4 text-xs font-semibold text-sky-300 hover:underline">
+          Watch Covers on @pillowdear →
+        </a>
+      </article>
+
+      <article class="glass-card flex flex-col justify-between rounded-2xl p-5">
+        <div>
+          <span class="rounded-full bg-amber-400/15 px-2.5 py-0.5 font-mono text-xs text-amber-200">Art &amp; Handcam</span>
+          <h3 class="mt-3 text-base font-bold text-white">Self-Drawn VTuber Art &amp; Handcams</h3>
+          <p class="mt-2 text-xs leading-relaxed text-violet-100/80">
+            Illustration streams, model sketching, and tactile desk handcam sessions with crisp ASMR audio.
+          </p>
+        </div>
+        <a href="https://youtube.com/@pillowdear/videos" target="_blank" rel="noopener noreferrer" class="mt-4 text-xs font-semibold text-sky-300 hover:underline">
+          Watch Streams on @pillowdear →
+        </a>
+      </article>
+    </div>
+  </div>
+</section>

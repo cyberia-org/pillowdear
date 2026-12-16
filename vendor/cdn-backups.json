@@ -1,0 +1,27 @@
+{
+  "mode": "backup-only",
+  "note": "Cold-standby CDN links kept strictly for disaster-recovery backup. Active HTML loads local vendored packages only.",
+  "backups": {
+    "htmx.org": {
+      "version": "2.0.11",
+      "urls": [
+        "https://unpkg.com/htmx.org@2.0.11/dist/htmx.min.js",
+        "https://cdn.jsdelivr.net/npm/htmx.org@2.0.11/dist/htmx.min.js"
+      ],
+      "sha256": "d6fdc75f204e6bdefa99b69bf1e6d4ac69b8a364f77929f45c13476b4000f717"
+    },
+    "tailwindcss": {
+      "version": "4.3.5",
+      "urls": [
+        "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4",
+        "https://unpkg.com/@tailwindcss/browser@4"
+      ]
+    },
+    "pillowdear-profile": {
+      "urls": [
+        "https://yt3.googleusercontent.com/_MenDDzC5Na3OEFXk9L0lg1RYkmbP3th6ug6l0v8MwSGjEFH61CBmtm_VT2D3IXN1NZ_S_nUQQ=s900-c-k-c0x00ffffff-no-rj"
+      ],
+      "sha256": "1ea41f1262e55715f463ae17f6bda20ac059a6babad1f501906bba3393d9b646"
+    }
+  }
+}
