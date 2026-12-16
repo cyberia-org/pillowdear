@@ -1,0 +1,57 @@
+# PillowDear Portfolio — COCOMO II.2000 Post-Architecture & AI Tools Estimation Report
+
+> **Project:** PillowDear YouTube Creator Portfolio (`https://youtube.com/@pillowdear`)  
+> **Repository:** [`cyberia-org/pillowdear`](https://github.com/cyberia-org/pillowdear)  
+> **Live Site:** [`https://cyberia-org.github.io/pillowdear/`](https://cyberia-org.github.io/pillowdear/)  
+> **Maintainer:** Dr. Abyss (`dr.abyss@outlook.com`)  
+> **Model Applied:** **COCOMO II.2000 Post-Architecture** (Boehm et al., 2000: $A=2.94,\; B=0.91,\; C=3.67,\; D=0.28$) — Nominal, Classical Calibrated, and **AI-Tools Calibrated** + Observed AI-Assisted Delivery & Device Depreciation TCO
+
+---
+
+## 1. Executive Summary
+
+This report presents a complete, reproducible **COCOMO II.2000 Post-Architecture** effort, schedule, and economic cost evaluation of the **PillowDear** frontend portfolio — a zero-CDN, hypermedia-driven web application built with **Tailwind CSS v4.3.5**, **HTMX 2.0.11**, and **CSS3** under Red-Green-Refactor TDD and **Headless Chromium** verification.
+
+The primary authored codebase totals **1,759 Source Lines of Code (1.759 KSLOC)** across **20 authored source files** (`1,074` SLOC authored frontend production code + `685` SLOC Python TDD & Headless Chromium CDP E2E tests; **63.78%** test-to-production ratio). Vendored libraries (`vendor/htmx/htmx.min.js`), compiled CSS (`assets/css/tailwind.css`), vendored media (`assets/img/pillowdear-profile.jpg`, `131,034` B, `900×900` JPEG), and Markdown prose (`docs/`, `README.md`) are excluded.
+
+| COCOMO II.2000 Model (Primary Scope: **1.759 KSLOC**) | Effort ($E$, PM) | Effort (Hours @ 152 h/PM) | Schedule ($T_{\text{dev}}$, mo) | Avg. Staff ($P$, FTE) | Est. Cost @ `$56,286/yr` | Est. Cost @ `$120k/yr` | Est. Cost @ `$180k/yr` |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **COCOMO II.2000 — Nominal** ($E_{\text{exp}}=1.0997,\; \text{EAF}=1.000000$) | **5.47** | 831.6 | 6.30 | 0.87 | $25,662 | $54,710 | $82,065 |
+| **COCOMO II.2000 — Classical Calibrated** ($E_{\text{exp}}=1.0114,\; \text{EAF}=0.287114$) | **1.49** | 227.1 | 4.14 | 0.36 | $7,009 | $14,944 | $22,416 |
+| **COCOMO II.2000 — AI-Tools Calibrated** ($E_{\text{exp}}=0.9724,\; \text{EAF}=0.138723$) | **0.71** | 107.4 | 3.32 | 0.21 | $3,313 | $7,063 | $10,595 |
+
+---
+
+## 2. SLOC Breakdown Across Scopes
+
+| Artifact / Language | Files | Total Lines | Blank | Comments | Executable SLOC |
+|---|---:|---:|---:|---:|---:|
+| **Python — TDD & Headless Chromium E2E** (`tests/*.py`) | 5 | 797 | 112 | 0 | **685** |
+| **HTML — HTMX Partials** (`partials/*.html`) | 11 | 570 | 22 | 0 | **548** |
+| **HTML — Application Shell** (`index.html`) | 1 | 304 | 8 | 1 | **295** |
+| **CSS3 & Tailwind Source** (`custom.css`, `input.css`) | 2 | 254 | 31 | 13 | **210** |
+| **JavaScript — Tailwind Config** (`tailwind.config.js`) | 1 | 22 | 0 | 1 | **21** |
+| **Primary Authored Subtotal** *(Headline)* | **20** | **1,947** | **173** | **15** | **1,759** |
+| **JSON — Direct Package & Backup CDN Manifests** | 2 | 59 | 0 | 0 | 59 |
+| **Shell — Local Build & Publish Script** (`scripts/build.sh`) | 1 | 41 | 5 | 1 | 35 |
+| **Full Engineering Subtotal** | **23** | **2,047** | **178** | **16** | **1,853** |
+
+| Scope | KSLOC | Nominal (PM / hrs / mo) | Classical Cal. (PM / hrs / mo) | AI-Tools Cal. (PM / hrs / mo) | AI-Tools Cost @ `$120k/yr` |
+|---|---:|---:|---:|---:|---:|
+| **Authored Frontend Prod Only** | 1.074 | 3.18 PM / 483.4 h / 5.30 mo | 0.91 PM / 137.9 h / 3.56 mo | **0.44 PM** / 66.4 h / 2.88 mo | **$4,372** |
+| **Primary Authored (+ TDD/E2E)** | 1.759 | 5.47 PM / 831.6 h / 6.30 mo | 1.49 PM / 227.1 h / 4.14 mo | **0.71 PM** / 107.4 h / 3.32 mo | **$7,063** |
+| **Full Engineering (+ Build/JSON)** | 1.853 | 5.79 PM / 880.6 h / 6.42 mo | 1.58 PM / 239.4 h / 4.21 mo | **0.74 PM** / 112.9 h / 3.36 mo | **$7,430** |
+
+---
+
+## 3. AI Tools Acceleration, Device Depreciation & Session TCO
+
+Using straight-line hardware depreciation (`$60.00/mo` = `$0.375/active-hr` at 160 hrs/mo), utilities (`$15.00/mo` = `$0.094/hr`), and `$100/mo` LLM subscription (`$0.625/hr`) over a `0.50 hr` (`0.0033 PM`) end-to-end build session:
+
+| Cost Component | Observed Session (Subscription Basis) | Observed Session (Metered API Basis) | COCOMO II AI-Tools Calibrated (`0.71 PM` @ `$120k/yr`) |
+|---|---:|---:|---:|
+| **Hardware Device Depreciation** | **$0.19** | **$0.19** | $43 |
+| **Utilities (Power & Broadband)** | **$0.05** | **$0.05** | *(in loaded rate)* |
+| **AI Coding Tools (LLM Agent)** | **$0.31** | **$1.10** | $71 |
+| **Non-Labor + Depreciation Subtotal** | **$0.55** | **$1.34** | **$114** |
+| **Total Economic Cost (Incl. `$32.89` Solo Time vs. `$7,063`)** | **$33.44** | **$34.23** | **$7,177** |
