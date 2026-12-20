@@ -55,3 +55,17 @@ Using straight-line hardware depreciation (`$60.00/mo` = `$0.375/active-hr` at 1
 | **AI Coding Tools (LLM Agent)** | **$0.31** | **$1.10** | $71 |
 | **Non-Labor + Depreciation Subtotal** | **$0.55** | **$1.34** | **$114** |
 | **Total Economic Cost (Incl. `$32.89` Solo Time vs. `$7,063`)** | **$33.44** | **$34.23** | **$7,177** |
+---
+
+## 8. Refreshed USD & INR Summary (`85 INR/USD`, Web Report Sync)
+
+- **Web Report (`gh-pages`):** https://cyberia-org.github.io/pillowdear/cocomo.html
+- **Measured Code & Configs:** **1,807 SLOC** (`21` files) · **All Tracked Text:** **1,902 SLOC** (`27` files)
+
+| Model (Code & Configs, $K = 1.807$) | $K$ | Effort $E$ (PM) | Hours (@152h) | Schedule $T$ (mo) | Team $P$ | Est. Cost (USD) | Est. Cost (INR) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Basic COCOMO 81 — Organic | 1.807 | 4.47 | 679.0 | 4.42 | 1.01 | **$50,286** | **42,74,316** |
+| Basic COCOMO 81 — Semi-Detached | 1.807 | 5.82 | 884.6 | 4.63 | 1.26 | **$65,516** | **55,68,827** |
+| COCOMO II.2000 — Nominal | 1.807 | 5.64 | 856.6 | 6.36 | 0.89 | **$63,439** | **53,92,293** |
+| COCOMO II.2000 — Classical Calibrated | 1.807 | 2.50 | 380.5 | 4.85 | 0.52 | **$28,179** | **23,95,189** |
+| COCOMO II.2000 — AI-Tools Calibrated | 1.807 | 1.07 | 162.3 | 3.74 | 0.29 | **$12,021** | **10,21,750** |
