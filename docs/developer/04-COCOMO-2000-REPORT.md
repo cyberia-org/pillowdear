@@ -69,3 +69,36 @@ Using straight-line hardware depreciation (`$60.00/mo` = `$0.375/active-hr` at 1
 | COCOMO II.2000 — Nominal | 1.807 | 5.64 | 856.6 | 6.36 | 0.89 | **$63,439** | **53,92,293** |
 | COCOMO II.2000 — Classical Calibrated | 1.807 | 2.50 | 380.5 | 4.85 | 0.52 | **$28,179** | **23,95,189** |
 | COCOMO II.2000 — AI-Tools Calibrated | 1.807 | 1.07 | 162.3 | 3.74 | 0.29 | **$12,021** | **10,21,750** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **9** attributed AI session(s) and enriched via `gh` for `cyberia-org/pillowdear`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/pillowdear`](https://github.com/cyberia-org/pillowdear) (Public, `193 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **9** |
+| **Deduplicated Brain Data** | **0.72 MB** (`741.3 KB`) |
+| **Raw Brain On-Disk Footprint** | 1.47 MB (`1,510.2 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **25,048** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `0.41 KB/SLOC` (`13.9 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `3.84x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$12,027** (`10,22,294 INR`, `1.07 PM`) |
+| **Brain-Weighted Pro LLM Allocation (0.85% share)** | **$3** (`255 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 259.0 KB | 0.25 MB | 34.9% |
+| Steps, Tasks & Messages | 95.2 KB | 0.09 MB | 12.8% |
+| Scratch Scripts (`scratch/`) | 154.6 KB | 0.15 MB | 20.9% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 232.6 KB | 0.23 MB | 31.4% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
